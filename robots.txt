@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://excel-workbook.relievv.in/sitemap.xml
